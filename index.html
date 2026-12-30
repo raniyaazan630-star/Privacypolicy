@@ -8,4 +8,216 @@
     :root {
       --bg: #fff6ec;
       --card: #ffffff;
-      
+      --ink: #1f2e4b;
+      --muted: #54617a;
+      --accent: #e86a50;
+      --border: #ebe2d7;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      box-shadow: 0 10px 30px rgba(31, 46, 75, 0.06);
+    }
+
+    header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #ffe1d6;
+      color: #8c3420;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 2rem;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.2rem;
+      color: var(--ink);
+    }
+
+    p, ul {
+      margin: 0 0 14px;
+      color: #2f3e5c;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-box {
+      margin-top: 12px;
+      padding: 16px 18px;
+      background: #fff8f0;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+
+    .contact-box p {
+      margin: 4px 0;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 520px) {
+      main {
+        padding: 24px 18px;
+      }
+
+      h1 {
+        font-size: 1.65rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">Sky Hop &middot; Android Game</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta"><strong>Effective Date:</strong> December 30, 2026 &nbsp;|&nbsp; <strong>Package ID:</strong> com.aistudio.skyhop.vqzmrk</p>
+    </header>
+
+    <section>
+      <p>
+        This Privacy Policy explains how <strong>Sky Hop</strong> (&ldquo;the App&rdquo;) handles information when you install and play the game on your Android device. Your privacy is important, and Sky Hop is built to be played completely offline without collecting personal information.
+      </p>
+    </section>
+
+    <section>
+      <h2>1. Information We Collect</h2>
+      <p>
+        We do <strong>not</strong> collect, transmit, sell, or share any personal information. Sky Hop does not require an account, sign-in, email address, location, contacts, photos, camera, or microphone access.
+      </p>
+      <p>
+        To save your game progress on your device, Sky Hop stores only local gameplay preferences using Android DataStore:
+      </p>
+      <ul>
+        <li>Your highest score</li>
+        <li>Your total collected stars</li>
+        <li>Your unlocked and selected sprite skins</li>
+        <li>Your sound and haptic feedback preferences</li>
+      </ul>
+      <p>
+        This data remains strictly on your device and is not sent to the developer or any third-party server.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Permissions</h2>
+      <p>
+        Sky Hop does <strong>not</strong> request any sensitive or runtime Android permissions, and it does not request Internet access permission.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Device Backups</h2>
+      <p>
+        Android&rsquo;s built-in backup feature is enabled for this App. Depending on your device settings, your operating system may back up your local game preferences (such as high score and unlocked sprites) to your personal Google account backup storage. These backups are managed by Android and Google, not by the developer.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Third-Party Services, Ads, and Analytics</h2>
+      <p>
+        Sky Hop does <strong>not</strong> display third-party advertisements, does <strong>not</strong> include in-app purchases, and does <strong>not</strong> integrate analytics, crash reporting, or tracking SDKs that collect user data.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Children&rsquo;s Privacy</h2>
+      <p>
+        Because Sky Hop does not collect any personal information from anyone, it is safe for players of all ages and does not knowingly collect personal data from children under 13 (or the equivalent minimum age in your jurisdiction).
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Deleting Your Data</h2>
+      <p>
+        You can delete all locally saved Sky Hop game data at any time by clearing the App&rsquo;s storage in your Android device settings or by uninstalling the App.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Changes to This Privacy Policy</h2>
+      <p>
+        If future updates to Sky Hop introduce new features that affect data handling, this Privacy Policy will be updated and the effective date at the top of this page will be revised accordingly.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Contact Us</h2>
+      <p>
+        If you have any questions or concerns about this Privacy Policy or Sky Hop, please contact us:
+      </p>
+      <div class="contact-box">
+        <p><strong>App:</strong> Sky Hop (<code>com.aistudio.skyhop.vqzmrk</code>)</p>
+        <p><strong>Email:</strong> <a href="mailto:mhasnain1276@gmail.com">mhasnain1276@gmail.com</a></p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Sky Hop. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
